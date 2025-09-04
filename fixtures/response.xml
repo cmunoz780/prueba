@@ -1,0 +1,771 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+   <soapenv:Body>
+      <ns2:getConsultaRutResponse xmlns:ns2="http://ejb.ws.civil.oficinavirtual.pjud.com/">
+         <return>
+            <controlDTO>
+               <codResultado>true</codResultado>
+               <descripcionResultado>Llamada correcta al servicio.</descripcionResultado>
+            </controlDTO>
+            <listaRut>
+               <apMaterno>HERRERA</apMaterno>
+               <apPaterno>ALBERTO ARTURO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>2</dv>
+               <fechaRegistro>2025-01-30 10:03:03.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ESPINOZA</nombre>
+               <rut>8573160</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>MORENO</apMaterno>
+               <apPaterno>ALEJANDRO LUIS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-30 10:10:47.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>LÓPEZ</nombre>
+               <rut>12115318</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>YAÑEZ</apMaterno>
+               <apPaterno>ALICIA ELENA DEL CARMEN</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>0</dv>
+               <fechaRegistro>2025-01-30 10:13:36.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>SALINAS</nombre>
+               <rut>4776296</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ERIZA</apMaterno>
+               <apPaterno>ANA MARÍA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-30 13:35:00.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MEZA</nombre>
+               <rut>7049124</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>SALAS</apMaterno>
+               <apPaterno>MITZI ANDREA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>8</dv>
+               <fechaRegistro>2025-01-30 13:36:01.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>AGUILAR</nombre>
+               <rut>13488991</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>PETERSEN</apMaterno>
+               <apPaterno>BÁRBARA MARÍA CRISTINA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>3</dv>
+               <fechaRegistro>2025-01-30 17:32:30.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>SÁNCHEZ</nombre>
+               <rut>6830862</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CHACÓN</apMaterno>
+               <apPaterno>CARLOS ALBERTO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>3</dv>
+               <fechaRegistro>2025-01-30 17:33:32.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>FIGUEROA</nombre>
+               <rut>12720082</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>RUIZ</apMaterno>
+               <apPaterno>CARLOS FERNANDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>6</dv>
+               <fechaRegistro>2025-01-30 17:39:30.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>LARRAL</nombre>
+               <rut>8598380</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>MUSSONS</apMaterno>
+               <apPaterno>CARMEN GLORIA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-30 17:40:46.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>DOMÍNGUEZ</nombre>
+               <rut>13675589</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>BARRIOS</apMaterno>
+               <apPaterno>CHRISTIAN EDMUNDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-30 17:41:34.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>IBARRA</nombre>
+               <rut>12779295</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>BRAVO</apMaterno>
+               <apPaterno>CHRISTIAN EDUARDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-30 17:42:44.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>BUSTOS</nombre>
+               <rut>7774468</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>HERNÁNDEZ</apMaterno>
+               <apPaterno>CLAUDIO RUBÉN</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>4</dv>
+               <fechaRegistro>2025-01-30 17:44:04.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>SOTOMAYOR</nombre>
+               <rut>13860008</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>PERALTA</apMaterno>
+               <apPaterno>CLAUDIO ANDRÉS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>4</dv>
+               <fechaRegistro>2025-01-30 17:47:21.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>CORTÉS</nombre>
+               <rut>10045201</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>OGALDE</apMaterno>
+               <apPaterno>CRISTIAN MIGUEL</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-30 17:48:43.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MESSINA</nombre>
+               <rut>13869531</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>RODRÍGUEZ</apMaterno>
+               <apPaterno>CRISTIAN IGNACIO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>3</dv>
+               <fechaRegistro>2025-01-30 17:49:49.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>JOSSE</nombre>
+               <rut>9992034</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>OYARZUN</apMaterno>
+               <apPaterno>DANIEL CARLOS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>5</dv>
+               <fechaRegistro>2025-01-30 17:50:47.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ACUÑA</nombre>
+               <rut>8100140</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>HERNÁNDEZ</apMaterno>
+               <apPaterno>EUGENIO ALEJANDRO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>8</dv>
+               <fechaRegistro>2025-01-30 17:53:40.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ALISTE</nombre>
+               <rut>9200081</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CORREA</apMaterno>
+               <apPaterno>FRANCISCO JAVIER</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>0</dv>
+               <fechaRegistro>2025-01-30 17:54:49.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MONTES</nombre>
+               <rut>8921699</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CARRASCO</apMaterno>
+               <apPaterno>FRANCISCO JAVIER ENRIQUE</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>0</dv>
+               <fechaRegistro>2025-01-30 17:55:50.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MATAS</nombre>
+               <rut>17195379</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>SOTO</apMaterno>
+               <apPaterno>GEORGETTE CAROLINA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-30 17:56:59.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>JONES</nombre>
+               <rut>15474813</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>RUIZ</apMaterno>
+               <apPaterno>GONZALO JAVIER</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>8</dv>
+               <fechaRegistro>2025-01-30 17:59:02.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>REQUENA</nombre>
+               <rut>8829213</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>DROGUETT</apMaterno>
+               <apPaterno>GONZALO PATRICIO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-30 17:59:59.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MARCUELLO</nombre>
+               <rut>13096137</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CARRASCO</apMaterno>
+               <apPaterno>HÉCTOR PATRICIO ROBERTO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>0</dv>
+               <fechaRegistro>2025-01-30 18:01:14.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>DAZA</nombre>
+               <rut>5125958</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ARTIGAS</apMaterno>
+               <apPaterno>IRIS JIMENA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>6</dv>
+               <fechaRegistro>2025-01-30 18:03:30.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MORENO</nombre>
+               <rut>5105298</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CANALES</apMaterno>
+               <apPaterno>ISMAEL CARLOS HUMBERTO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-30 18:04:34.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>PINTO</nombre>
+               <rut>5739416</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>BASUALTO</apMaterno>
+               <apPaterno>JAIME GUILLERMO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-30 18:10:11.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>HEUFEMANN</nombre>
+               <rut>11948713</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ARENAS</apMaterno>
+               <apPaterno>JAIME VLADIMIR</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-30 18:11:25.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>FERNÁNDEZ</nombre>
+               <rut>8994833</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CHAMORRO</apMaterno>
+               <apPaterno>JAVIERA VALENTINA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-30 18:12:36.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>LE ROY</nombre>
+               <rut>16353424</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>QUIJADA</apMaterno>
+               <apPaterno>JORGE ARMANDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-30 18:14:03.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>VICENCIO</nombre>
+               <rut>10473161</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ELLENBERG</apMaterno>
+               <apPaterno>JORGE CARLOS GUILLERMO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>8</dv>
+               <fechaRegistro>2025-01-30 18:15:09.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>NAVARRETE</nombre>
+               <rut>6745931</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>FIGUEROA</apMaterno>
+               <apPaterno>JUAN ARNALDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-30 18:16:18.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ASTUDILLO</nombre>
+               <rut>7184105</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CONTARDO</apMaterno>
+               <apPaterno>JUAN CARLOS ELEUTERIO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-30 18:17:34.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>HOGTERT</nombre>
+               <rut>4674781</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>MOBAREC</apMaterno>
+               <apPaterno>JUAN PABLO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-30 18:18:53.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>KATUNARIC</nombre>
+               <rut>14118944</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>GONZÁLEZ</apMaterno>
+               <apPaterno>JUDITH ANGÉLICA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-31 08:32:18.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ARENAS</nombre>
+               <rut>13780471</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>POLO</apMaterno>
+               <apPaterno>JULIO ALFONSO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>0</dv>
+               <fechaRegistro>2025-01-31 08:34:56.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>NÚÑEZ</nombre>
+               <rut>7328152</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>BURGOS</apMaterno>
+               <apPaterno>JULIO ARMANDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-31 08:39:44.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>NAVARRETE</nombre>
+               <rut>13820134</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ÁLVAREZ</apMaterno>
+               <apPaterno>LEYLA DENNIS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-31 08:42:05.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>PIZARRO</nombre>
+               <rut>14357873</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>NAVARRO</apMaterno>
+               <apPaterno>LUIS ALFREDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>2</dv>
+               <fechaRegistro>2025-01-31 08:43:20.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>EGAÑA</nombre>
+               <rut>4774062</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>MONTES</apMaterno>
+               <apPaterno>LUIS EDUARDO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-31 08:44:15.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MONTES</nombre>
+               <rut>7051964</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>DÍAZ</apMaterno>
+               <apPaterno>LUIS FELIPE</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-31 08:48:18.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>VERSALOVIC</nombre>
+               <rut>9421607</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>GONZÁLEZ</apMaterno>
+               <apPaterno>MAGALY ALEJANDRA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>5</dv>
+               <fechaRegistro>2025-01-31 08:49:17.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>CRETTON</nombre>
+               <rut>10697503</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>VALENZUELA</apMaterno>
+               <apPaterno>MANUEL FRANCISCO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>4</dv>
+               <fechaRegistro>2025-01-31 08:50:21.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>NAVARRO</nombre>
+               <rut>17265654</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>AGUIRRE</apMaterno>
+               <apPaterno>MANUEL ALEJANDRO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>6</dv>
+               <fechaRegistro>2025-01-31 08:51:52.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MANRÍQUEZ</nombre>
+               <rut>7510221</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>PIÑA</apMaterno>
+               <apPaterno>MARCELA MONTSERRAT</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-31 08:52:49.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>VÁSQUEZ</nombre>
+               <rut>11737239</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>DAVICO</apMaterno>
+               <apPaterno>MARCELO LUIS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>6</dv>
+               <fechaRegistro>2025-01-31 08:53:39.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>RAMÍREZ</nombre>
+               <rut>7893951</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CHESTA</apMaterno>
+               <apPaterno>MARCO ANDRÉS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-31 08:54:25.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>QUIERO</nombre>
+               <rut>8052661</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>GALLEGOS</apMaterno>
+               <apPaterno>MARCOS ISMAEL</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>5</dv>
+               <fechaRegistro>2025-01-31 09:41:36.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>RODRÍGUEZ</nombre>
+               <rut>11838522</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>VALENCIA</apMaterno>
+               <apPaterno>MARIA VICTORIA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-31 09:42:38.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MERCAIDO</nombre>
+               <rut>5527830</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>HIDALGO</apMaterno>
+               <apPaterno>MARIO ESTEBAN</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>5</dv>
+               <fechaRegistro>2025-01-31 09:43:51.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ACUÑA</nombre>
+               <rut>11963570</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>BOSSHARDT</apMaterno>
+               <apPaterno>OSCAR ENRIQUE</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>6</dv>
+               <fechaRegistro>2025-01-31 09:44:49.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ULLOA</nombre>
+               <rut>4733816</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>LÓPEZ</apMaterno>
+               <apPaterno>PABLO CRISTIAN</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-31 09:45:47.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>FLORES</nombre>
+               <rut>15009538</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CORTÉS</apMaterno>
+               <apPaterno>PATRICIO ANDRÉS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>6</dv>
+               <fechaRegistro>2025-01-31 09:46:45.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>BARRAZA</nombre>
+               <rut>13424144</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>TELLO</apMaterno>
+               <apPaterno>RENÉ FRANCISCO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>5</dv>
+               <fechaRegistro>2025-01-31 09:48:04.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>CASTRO</nombre>
+               <rut>5849377</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ARAVENA</apMaterno>
+               <apPaterno>RICARDO ANTONIO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>3</dv>
+               <fechaRegistro>2025-01-31 09:49:08.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>SELMAN</nombre>
+               <rut>9146129</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>GALLEGUILLOS</apMaterno>
+               <apPaterno>SERGIO ANTONIO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-31 09:50:22.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ÁLVAREZ</nombre>
+               <rut>7662295</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ARZE</apMaterno>
+               <apPaterno>SERGIO ARTURO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-31 09:51:23.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ROMANI</nombre>
+               <rut>8085721</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CANDIA</apMaterno>
+               <apPaterno>SERGIO ENRIQUE</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-31 09:52:23.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ORTIZ</nombre>
+               <rut>6692768</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>BERTERO</apMaterno>
+               <apPaterno>STEFANO RENATO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>1</dv>
+               <fechaRegistro>2025-01-31 09:53:34.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>SICHEL</nombre>
+               <rut>12013971</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ROSENBERG</apMaterno>
+               <apPaterno>TEODORO ANDRÉS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-31 09:55:03.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ARANCIBIA</nombre>
+               <rut>13321819</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>VEAS</apMaterno>
+               <apPaterno>TERESA SILVIA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>7</dv>
+               <fechaRegistro>2025-01-31 09:56:05.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>PIZARRO</nombre>
+               <rut>7716887</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>HAMILTON</apMaterno>
+               <apPaterno>TOMÁS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>2</dv>
+               <fechaRegistro>2025-01-31 09:57:02.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>VELASCO</nombre>
+               <rut>7254679</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>DE BRITO</apMaterno>
+               <apPaterno>TOMÁS FRANCISCO</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-31 09:58:39.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>CRUZ</nombre>
+               <rut>16483003</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ROJAS</apMaterno>
+               <apPaterno>VÍCTOR MANUEL</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>3</dv>
+               <fechaRegistro>2025-01-31 09:59:55.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ÁLVAREZ</nombre>
+               <rut>11948956</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>RODRÍGUEZ</apMaterno>
+               <apPaterno>VIVIANA LIDIA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-31 10:01:06.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>GALLARDO</nombre>
+               <rut>15610706</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>LARRAÍN</apMaterno>
+               <apPaterno>BÁRBARA ANDREA CATALINA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>8</dv>
+               <fechaRegistro>2025-01-31 10:02:22.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>ERAZO</nombre>
+               <rut>15313136</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>FERNÁNDEZ</apMaterno>
+               <apPaterno>PAULINA FRANCISCA</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>8</dv>
+               <fechaRegistro>2025-01-31 10:06:10.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>PAVEZ</nombre>
+               <rut>15771906</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>ALTAMIRANO</apMaterno>
+               <apPaterno>CLAUDIO FELIPE</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>9</dv>
+               <fechaRegistro>2025-01-31 10:07:11.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>RODRÍGUEZ</nombre>
+               <rut>13902651</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>SÁNCHEZ</apMaterno>
+               <apPaterno>MAXIMILIANO JOSÉ</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>3</dv>
+               <fechaRegistro>2025-01-31 10:08:38.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>DERIO</nombre>
+               <rut>13233382</rut>
+            </listaRut>
+            <listaRut>
+               <apMaterno>CATALDO</apMaterno>
+               <apPaterno>FELIPE ANDRÉS</apPaterno>
+               <descripcion>BCE</descripcion>
+               <dv>K</dv>
+               <fechaRegistro>2025-01-31 10:09:35.0</fechaRegistro>
+               <flgVigente>1</flgVigente>
+               <idInstitucion>6</idInstitucion>
+               <nombre>MOYA</nombre>
+               <rut>15771158</rut>
+            </listaRut>
+         </return>
+      </ns2:getConsultaRutResponse>
+   </soapenv:Body>
+</soapenv:Envelope>

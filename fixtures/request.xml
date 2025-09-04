@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ejb="http://ejb.ws.civil.oficinavirtual.pjud.com/">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <ejb:getConsultaRut>
+      <institucion>
+        <claveInstitucion>9371$Tgwcm</claveInstitucion>
+        <idInstitucion>6</idInstitucion>
+      </institucion>
+    </ejb:getConsultaRut>
+  </soapenv:Body>
+</soapenv:Envelope>

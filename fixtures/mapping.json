@@ -1,0 +1,12 @@
+{
+  "bySoapAction": {
+    "http://ejb.ws.civil.oficinavirtual.pjud.com/getConsultaRut": "response.xml"
+  },
+  "byOperation": {
+    "ejb:getConsultaRut": "response.xml"
+  },
+  "byRequestEquals": {
+    "request.xml": "response.xml"
+  },
+  "default": "response.xml"
+}
